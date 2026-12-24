@@ -1,4 +1,3 @@
-Designing and building things for the web and macOS.
 
 ### Projects
 
